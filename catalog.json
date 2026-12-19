@@ -1,0 +1,18 @@
+[
+    {
+        "type": "Star",
+        "name": "Rigel",
+        "constellation": "Orion",
+        "distance_ly": 863.0,
+        "magnitude": 0.13,
+        "spectral_type": "B8Ia"
+    },
+    {
+        "type": "Planet",
+        "name": "Kepler-186f",
+        "constellation": "Cygnus",
+        "distance_ly": 582.0,
+        "magnitude": 14.0,
+        "host_star": "kelper*186"
+    }
+]
